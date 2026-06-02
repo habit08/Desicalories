@@ -1,0 +1,6 @@
+{
+  "name": "Indian Calorie & Micronutrient Tracker",
+  "description": "Comprehensive Indian calorie, macro, and micro-nutrient tracker with AI-powered food recognition, personalized recommendations, and health metrics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
